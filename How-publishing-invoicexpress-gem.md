@@ -13,6 +13,6 @@ File: invoicexpress-0.1.8.gem
 
 So we can run ```gem push <File>```.
 
-Using the example you'll run ```gem push invoicexpress-0.1.8.gem ```. 
+Using the example, you'll run ```gem push invoicexpress-0.1.8.gem ```. 
 
 (http://guides.rubygems.org/publishing/#publishing-to-rubygemsorg)
