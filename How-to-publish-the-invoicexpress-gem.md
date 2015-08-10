@@ -1,6 +1,6 @@
 [Publishing your gem] (http://guides.rubygems.org/publishing/#publishing-to-rubygemsorg)
 
-After you have created a gemspec, you can build a gem from it using:
+After you have created/updated a gemspec, you can build a gem from it using:
  
 ```gem build invoicexpress.gemspec```.
 
