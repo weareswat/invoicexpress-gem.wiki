@@ -1,5 +1,3 @@
-[Publishing your gem] (http://guides.rubygems.org/publishing/#publishing-to-rubygemsorg)
-
 After you have created/updated a gemspec, you can build a gem from it using:
  
 ```gem build invoicexpress.gemspec```.
@@ -16,3 +14,5 @@ File: invoicexpress-0.1.8.gem
 So we can run ```gem push <File>```.
 
 Using the example, you'll run ```gem push invoicexpress-0.1.8.gem ```. 
+
+[Publishing your gem] (http://guides.rubygems.org/publishing/#publishing-to-rubygemsorg) (RubyGems.org documentation)
