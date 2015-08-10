@@ -1,1 +1,1 @@
-* [[How publishing invoicexpress-gem]]
+* [[How to publish the invoicexpress gem]]
