@@ -1,7 +1,7 @@
 1. Go to `lib/invoicexpress/version.rb` and increment `Invoicexpress::VERSION`.
 
 2. After you've updated the gemspec, you can build a gem from it using:
-`gem build invoicexpress.gemspec`.
+```gem build invoicexpress.gemspec```.
 
 The result should be something like this:
 
